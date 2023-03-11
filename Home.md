@@ -1,5 +1,3 @@
-# CliHats
-
 CliHats is a java library to easily extend your java-program with a command-line interface in a functional, declarative style.
 
 CliHats offers
